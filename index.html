@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Елизавета Захарова — UX/UI-дизайнер</title>
+  <meta name="description" content="Портфолио начинающего UX/UI-дизайнера Елизаветы Захаровой: учебные проекты, концепции приложений, типографика и визуальные системы.">
+  <meta name="theme-color" content="#e9e5db">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Елизавета Захарова — на главную">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <circle cx="20" cy="20" r="18" fill="currentColor"/>
+          <path d="M20 7c.9 6.8 4.2 10.1 11 11-6.8.9-10.1 4.2-11 11-.9-6.8-4.2-10.1-11-11 6.8-.9 10.1-4.2 11-11z" fill="#e9e5db"/>
+        </svg>
+        <span class="brand-text">Е. Захарова</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основное меню">
+        <ul>
+          <li><a href="#home">Главная</a></li>
+          <li><a href="#about">Обо мне</a></li>
+          <li><a href="#portfolio">Портфолио</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ГЛАВНАЯ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Портфолио · 2026</p>
+          <h1 id="hero-title">Елизавета<br>Захарова</h1>
+          <p class="hero-role">UX/UI-дизайнер</p>
+          <p class="hero-lead">Проектирую интерфейсы, в которых красота и удобство работают вместе: понятная логика, аккуратная типографика и ничего лишнего.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio">Смотреть работы</a>
+            <a class="btn btn-ghost" href="#contacts">Связаться</a>
+          </div>
+        </div>
+
+        <!-- Адаптивная SVG-графика -->
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" focusable="false">
+            <g class="art-grid" stroke="currentColor" stroke-width="1" fill="none" opacity=".35">
+              <path d="M0 100H400M0 200H400M0 300H400M100 0V400M200 0V400M300 0V400"/>
+            </g>
+            <circle cx="250" cy="150" r="100" fill="#4f5b33"/>
+            <rect x="0" y="200" width="200" height="200" fill="#1d1d1b"/>
+            <rect x="200" y="300" width="200" height="100" fill="#cfc9ba"/>
+            <path d="M100 215c3 22 14 33 36 36-22 3-33 14-36 36-3-22-14-33-36-36 22-3 33-14 36-36z" fill="#e9e5db"/>
+            <path d="M310 40c2 14 9 21 23 23-14 2-21 9-23 23-2-14-9-21-23-23 14-2 21-9 23-23z" fill="#1d1d1b"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ОБО МНЕ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="section-head">
+          <p class="eyebrow">01 — Обо мне</p>
+          <h2 id="about-title">Дизайн, в котором есть логика</h2>
+        </div>
+
+        <div class="about-body">
+          <p>Привет! Меня зовут Елизавета, я студентка и начинающий UX/UI-дизайнер. Мне интересно создавать цифровые продукты, которые сочетают в себе эстетику, функциональность и удобство использования.</p>
+          <p>Я люблю изучать, как устроены интерфейсы, замечать детали, которые влияют на впечатление пользователя, и искать способы сделать взаимодействие с цифровой средой более понятным и комфортным. В дизайне для меня важны не только внешний вид, но и логика: каждый элемент должен иметь своё назначение и дополнять общую концепцию.</p>
+          <p>Сейчас я развиваю навыки проектирования интерфейсов, визуальной коммуникации и работы с пользовательским опытом. В этом портфолио я собираю свои учебные проекты, эксперименты и идеи, которые помогают мне двигаться вперёд и формировать собственный подход к дизайну.</p>
+
+          <h3 class="skills-title">Чем занимаюсь</h3>
+          <ul class="skills">
+            <li>Проектирование интерфейсов</li>
+            <li>Пользовательский опыт (UX)</li>
+            <li>Визуальная коммуникация</li>
+            <li>Типографика и модульные сетки</li>
+            <li>Мобильные приложения</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ПОРТФОЛИО / ГАЛЕРЕЯ -->
+    <section class="section section-alt" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">02 — Портфолио</p>
+          <h2 id="portfolio-title">Избранные проекты</h2>
+          <p class="section-sub">Три учебные работы: от концепции интерфейса до экспериментов с сеткой и шрифтом.</p>
+        </div>
+
+        <div class="gallery">
+          <article class="card">
+            <figure>
+              <picture>
+                <source srcset="img/spotify-together.webp" type="image/webp">
+                <img src="img/spotify-together.jpg" width="482" height="966" loading="lazy" alt="Концепция Spotify Together: экран комнаты совместного прослушивания на тёмном фоне с зелёными кругами">
+              </picture>
+            </figure>
+            <div class="card-body">
+              <p class="tag">UX/UI Design · Концепция приложения · 2026</p>
+              <h3>Spotify Together</h3>
+              <p>Концепция функции совместного прослушивания музыки. Проект делает музыкальный сервис более социальным: друзья создают комнаты, делятся любимыми треками и слушают вместе.</p>
+              <ul class="card-list">
+                <li>Главная страница Spotify Together</li>
+                <li>Создание и подключение к комнатам</li>
+                <li>Список активных комнат друзей</li>
+                <li>Интерфейс совместного прослушивания</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <picture>
+                <source srcset="img/modular-grid.webp" type="image/webp">
+                <img src="img/modular-grid.jpg" width="507" height="966" loading="lazy" alt="Постер Modular Grid: модульная сетка, крупный заголовок, фрагмент здания и зелёный круг">
+              </picture>
+            </figure>
+            <div class="card-body">
+              <p class="tag">Graphic Design · Typography · 2026</p>
+              <h3>Modular Grid</h3>
+              <p>Экспериментальный проект по созданию визуальной системы на основе модульной сетки. Исследую, как взаимодействуют типографика, пространство и геометрические формы, сохраняя баланс между выразительностью и структурой.</p>
+              <ul class="card-list">
+                <li>Модульная сетка</li>
+                <li>Система заголовков и текстовых блоков</li>
+                <li>Композиции с геометрическими элементами</li>
+                <li>Единый визуальный стиль</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <figure>
+              <picture>
+                <source srcset="img/notes.webp" type="image/webp">
+                <img src="img/notes.jpg" width="481" height="966" loading="lazy" alt="Концепция приложения Notes: экран «Мои заметки» со списком записей и категориями">
+              </picture>
+            </figure>
+            <div class="card-body">
+              <p class="tag">UX/UI Design · Mobile App · 2026</p>
+              <h3>Notes</h3>
+              <p>Концепция минималистичного приложения для заметок и повседневных идей. Главный принцип — простота: быстро записать мысль, организовать информацию и легко найти нужное.</p>
+              <ul class="card-list">
+                <li>Главный экран со списком заметок</li>
+                <li>Создание и редактирование записей</li>
+                <li>Категории и организация информации</li>
+                <li>Минималистичная визуальная система</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- КОНТАКТЫ -->
+    <section class="section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts-grid">
+        <div class="section-head">
+          <p class="eyebrow">03 — Контакты</p>
+          <h2 id="contacts-title">Давайте поговорим</h2>
+          <p class="section-sub">Напишите, если хотите обсудить проект, задать вопрос или просто познакомиться.</p>
+
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:lizazaharova823@gmail.com">lizazaharova823@gmail.com</a></li>
+            <li><span>Телефон</span><a href="tel:+79225304401">+7 (922) 530-44-01</a></li>
+            <li><span>ВКонтакте</span><a href="https://vk.ru/llizzza100" target="_blank" rel="noopener noreferrer">vk.ru/llizzza100</a></li>
+          </ul>
+        </div>
+
+        <form class="form" id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Имя</label>
+            <input type="text" id="name" name="name" autocomplete="name" required placeholder="Как к вам обращаться">
+            <p class="error" id="name-error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required placeholder="name@example.com">
+            <p class="error" id="email-error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" rows="5" required placeholder="Расскажите, о чём хотите поговорить"></textarea>
+            <p class="error" id="message-error" role="alert"></p>
+          </div>
+          <button class="btn btn-primary" type="submit">Отправить</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copy">© 2026 Елизавета Захарова. Сайт создан в 2026 году.</p>
+
+      <ul class="social" aria-label="Контакты и соцсети">
+        <li>
+          <a href="https://vk.ru/llizzza100" target="_blank" rel="noopener noreferrer" aria-label="ВКонтакте">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><text x="12" y="16" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="700" fill="currentColor">VK</text></svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:lizazaharova823@gmail.com" aria-label="Написать на email">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M3 6h18v12H3zM3.500 6.500 12 13l8.500-6.500"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="tel:+79225304401" aria-label="Позвонить">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a1 1 0 0 1-1 1A15 15 0 0 1 4 5a1 1 0 0 1 1-1z"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="footer-links">
+        <a href="tel:+79225304401">+7 (922) 530-44-01</a>
+        <span aria-hidden="true">·</span>
+        <a href="mailto:lizazaharova823@gmail.com">lizazaharova823@gmail.com</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
